@@ -1,0 +1,8 @@
+C:\Users\goldm\Desktop\EJERCICIOS SEMANA 5 8455\SEM 5  VERSION C# EJER 2\bin\Debug\SEM 5 EJER 2.exe.config
+C:\Users\goldm\Desktop\EJERCICIOS SEMANA 5 8455\SEM 5  VERSION C# EJER 2\bin\Debug\SEM 5 EJER 2.exe
+C:\Users\goldm\Desktop\EJERCICIOS SEMANA 5 8455\SEM 5  VERSION C# EJER 2\bin\Debug\SEM 5 EJER 2.pdb
+C:\Users\goldm\Desktop\EJERCICIOS SEMANA 5 8455\SEM 5  VERSION C# EJER 2\obj\Debug\SEM 5 EJER 2.csproj.AssemblyReference.cache
+C:\Users\goldm\Desktop\EJERCICIOS SEMANA 5 8455\SEM 5  VERSION C# EJER 2\obj\Debug\SEM 5 EJER 2.csproj.CoreCompileInputs.cache
+C:\Users\goldm\Desktop\EJERCICIOS SEMANA 5 8455\SEM 5  VERSION C# EJER 2\obj\Debug\SEM 5 EJER 2.exe
+C:\Users\goldm\Desktop\EJERCICIOS SEMANA 5 8455\SEM 5  VERSION C# EJER 2\obj\Debug\SEM 5 EJER 2.pdb
+C:\Users\goldm\Desktop\EJERCICIOS SEMANA 5 8455\SEM 5  VERSION C# EJER 2\obj\Debug\SEM 5 EJER 2.exe.config

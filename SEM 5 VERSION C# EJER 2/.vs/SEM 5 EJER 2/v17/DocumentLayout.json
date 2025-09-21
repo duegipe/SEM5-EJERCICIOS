@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\goldm\\Desktop\\EJERCICIOS SEMANA 5 8455\\SEM 5 VERSION C# EJER 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFC1C2D-B230-4F8C-B462-C8EA48048782}|SEM 5 EJER 2.csproj|c:\\users\\goldm\\desktop\\ejercicios semana 5 8455\\sem 5 version c# ejer 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFC1C2D-B230-4F8C-B462-C8EA48048782}|SEM 5 EJER 2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\goldm\\Desktop\\EJERCICIOS SEMANA 5 8455\\SEM 5 VERSION C# EJER 2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\goldm\\Desktop\\EJERCICIOS SEMANA 5 8455\\SEM 5 VERSION C# EJER 2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T19:49:01.999Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
